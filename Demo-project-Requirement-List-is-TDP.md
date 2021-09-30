@@ -20,7 +20,6 @@ As an abbreviation for "Today I Learned Deserter Pursuit", It's a management sys
   - Til tranding Section
   - TIL making ranking zone
 - non technical factors.
-
  -UI/UX
  -Syntax
 
