@@ -42,6 +42,3 @@ As an abbreviation for "Today I Learned Deserter Pursuit", It's a management sys
   - TIL Keyword (Morpheme analysis)
 
 - non technical factors.
-
-
-
