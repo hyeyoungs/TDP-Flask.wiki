@@ -20,26 +20,26 @@ As an abbreviation for "Today I Learned Deserter Pursuit", It's a management sys
   - Til tranding Section
   - TIL making ranking zone
 - non technical factors.
- -UI/UX
- -Syntax
+  - UI/UX
+  - Syntax
 
 ## In the near future.
 - technical factors.
- - sign up / membership CRUD
- - sign in/ sign out
- - TIL Notification Systeam
+  - sign up / membership CRUD
+  - sign in/ sign out
+  - TIL Notification Systeam
 
 - non technical factors.
-- mainpage_view_Renewal
-- Css(front, standard)
+  - mainpage_view_Renewal
+  - Css(front, standard)
 
 ## Far into the future.
 
 - technical factors.
- -TIL Like
- -TIL Comment (git interlock - By git.api)
- -TIL Rank (The degree of admiration or ??)
- -TIL Keyword (Morpheme analysis)
+  - TIL Like
+  - TIL Comment (git interlock - By git.api)
+  - TIL Rank (The degree of admiration or ??)
+  - TIL Keyword (Morpheme analysis)
 
 - non technical factors.
 
