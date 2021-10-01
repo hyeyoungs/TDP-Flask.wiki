@@ -48,3 +48,10 @@ As an abbreviation for "Today I Learned Deserter Pursuit", It's a management sys
 
 ![mindmap](https://user-images.githubusercontent.com/38107948/135589241-6093d175-3350-45eb-9cb5-bce9da263a91.jpg)
 
+![wire_fram](https://user-images.githubusercontent.com/38107948/135589510-a509c008-c42a-4bec-ae45-2b9a14c93ea6.jpg)
+
+![1차](https://user-images.githubusercontent.com/38107948/135589513-65337101-b424-4ee5-88e3-8e472cbbdb9e.jpg)
+
+![til_crud](https://user-images.githubusercontent.com/38107948/135589515-c78f0453-4d6b-4c4b-878a-baffbae83529.jpg)
+
+![floscha](https://user-images.githubusercontent.com/38107948/135589517-73c03dcc-c172-41f4-9522-ace4531b87cd.jpg)
