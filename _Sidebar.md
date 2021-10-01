@@ -1,1 +1,1 @@
-TDP Wiki (Function, API Design)
+TDP Wiki
