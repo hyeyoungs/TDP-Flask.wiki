@@ -1,5 +1,7 @@
 # 1차 회고록
 
+![img](https://user-images.githubusercontent.com/38107948/135589139-b1d6d28b-45ef-4f83-a1d1-5b7621cd021b.jpg)
+
 ---
 
 # Keep
