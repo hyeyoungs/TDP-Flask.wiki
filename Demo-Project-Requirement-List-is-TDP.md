@@ -3,9 +3,9 @@ Welcome to the TDP wiki!
 # What is TDP?  
 As an abbreviation for "Today I Learned Deserter Pursuit", It's a management system for TIL(Today I Learned)
 
-## The first project goal.
+## The first project goal
 
-- The most important technical factor.
+- The most important technical factor
  - TIL CRUD
     - TIL Create, Read
     - TIL Update, Delete
@@ -16,10 +16,10 @@ As an abbreviation for "Today I Learned Deserter Pursuit", It's a management sys
  
 - Technical factors
   - TIL Search
-  - TIL Taging
+  - TIL Tagging
   - TIL Tranding Section
   - TIL Making Ranking Zone
-- Non technical factors.
+- Non technical factors
   - UI/UX
   - Syntax
 
@@ -29,7 +29,7 @@ As an abbreviation for "Today I Learned Deserter Pursuit", It's a management sys
   - Sign in/ Sign out
   - TIL Notification System
 
-- Non Technical Factors.
+- Non technical factors
   - Main page View Renewal
   - CSS(Front, Standard)
 
