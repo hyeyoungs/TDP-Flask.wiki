@@ -20,13 +20,13 @@ As an abbreviation for "Today I Learned Deserter Pursuit", It's a management sys
   - TIL Tranding Section
   - TIL Making Ranking Zone
 - Non technical factors
-  - UI/UX
+  - UI / UX
   - Syntax
 
 ## In the near future
 - Technical factors
   - Sign up / Membership CRUD
-  - Sign in/ Sign out
+  - Sign in / Sign out
   - TIL Notification System
 
 - Non technical factors
