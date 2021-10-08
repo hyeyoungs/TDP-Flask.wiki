@@ -1,13 +1,14 @@
 # Welcome to the TDP wiki!
 ---
 ## [Demo Project Requirement List is TDP](https://github.com/0sunzero0/TDP/wiki/Demo-Project-Requirement-List-is-TDP)
-## Home_page
 
-## KTP Project Retrospective
+## [Home_page](https://github.com/0sunzero0/TDP/wiki/Home_page)
 
-## Til_board_page
+## [KTP Project Retrospective](https://github.com/0sunzero0/TDP/wiki/KTP-Project-Retrospective)
+
+## [Til_board_page](https://github.com/0sunzero0/TDP/wiki/Til_board_page)
 ---
 
 # Authorized Personnel Only
 
-## we_check
+## [we_check](https://github.com/0sunzero0/TDP/wiki/we_check)
