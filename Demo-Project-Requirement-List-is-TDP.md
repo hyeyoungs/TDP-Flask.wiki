@@ -3,7 +3,7 @@ Welcome to the TDP wiki!
 # What is TDP?  
 As an abbreviation for "Today I Learned Deserter Pursuit", It's a management system for TIL(Today I Learned)
 
-## The first project goal
+## Project goal
 
 - The most important technical factor
  - TIL CRUD
