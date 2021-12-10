@@ -20,3 +20,8 @@
 ## 🔥 Project Period
 - [First Project] 2021-09-23 ~ 2021-09-30 
 - [Second Project] 2021-10-05 ~ 2021-10-19 
+
+## ⭐️ Team Member
+- [이호상](https://github.com/dpdtydz) (PM, Developer)
+- [김혜영](https://github.com/0sunzero0) (Developer)
+- [이진권](https://github.com/dlwlsrnjs) (Developer)
