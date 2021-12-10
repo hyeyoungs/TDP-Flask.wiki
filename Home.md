@@ -1,15 +1,8 @@
 # Welcome to the TDP wiki!
----
-## [Demo Project Requirement List is TDP](https://github.com/0sunzero0/TDP/wiki/Demo-Project-Requirement-List-is-TDP)
-
-## [Home_page](https://github.com/0sunzero0/TDP/wiki/Home_page)
-
-## [KTP Project Retrospective](https://github.com/0sunzero0/TDP/wiki/KTP-Project-Retrospective)
-
-## [Til_board_page](https://github.com/0sunzero0/TDP/wiki/Til_board_page)
----
-
-# Authorized Personnel Only
-
-## [we_check](https://github.com/0sunzero0/TDP/wiki/we_check)
+## 📝 What is TDP?
+- It's a management system for TIL(Today I Learned)
 ![홈페이지](https://user-images.githubusercontent.com/29566893/145568826-86a27353-991f-4758-9225-78b9417936fd.png)
+
+## 🔥 Project Period
+- [First Project] 2021-09-23 ~ 2021-09-30 
+- [Second Project] 2021-10-05 ~ 2021-10-19 
