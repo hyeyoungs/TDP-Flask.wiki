@@ -23,8 +23,8 @@
 - [이진권](https://github.com/dlwlsrnjs) (Developer)
 
 ## 🔥 Project Period
-- [First Project] 2021-09-23 ~ 2021-09-30 
-- [Second Project] 2021-10-05 ~ 2021-10-19 
+- [First Project] 2021-09-23 ~ 2021-09-30 [(1차 프로젝트 KPT)](https://github.com/0sunzero0/TDP/wiki/5.-KTP-First-Project-Retrospective)
+- [Second Project] 2021-10-05 ~ 2021-10-19 [(2차 프로젝트 KPT)](https://github.com/0sunzero0/TDP/wiki/6.-KTP-Second-Project-Retrospective)
 
 ## 🗓 Next Plan → [TDP-Spring](https://github.com/0sunzero0/TDP-Spring)
 - We are going to convert this project from flask to spring
