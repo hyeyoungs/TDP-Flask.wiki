@@ -28,4 +28,4 @@
 
 ## 🗓 Next Plan → [TDP-Spring](https://github.com/0sunzero0/TDP-Spring)
 - We are going to convert this project from flask to spring
-- We are going to upgrade the function of this project.
+- We are going to upgrade the function of this project
