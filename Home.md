@@ -18,9 +18,7 @@
 ![image](https://user-images.githubusercontent.com/29566893/145570158-58fd0c8f-49de-415f-9b2d-5fe170e0e51f.png)
 
 ## ⭐️ Team Member
-- [이호상](https://github.com/dpdtydz) (PM, Developer)
-- [김혜영](https://github.com/0sunzero0) (Developer)
-- [이진권](https://github.com/dlwlsrnjs) (Developer)
+[김혜영](https://github.com/0sunzero0), [이진권](https://github.com/dlwlsrnjs),[이호상](https://github.com/dpdtydz)
 
 ## 🔥 Project Period
 - [First Project] 2021-09-23 ~ 2021-09-30 [(1차 프로젝트 KPT)](https://github.com/0sunzero0/TDP/wiki/5.-KTP-First-Project-Retrospective)
